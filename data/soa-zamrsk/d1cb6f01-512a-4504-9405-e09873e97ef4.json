@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d1cb6f01-512a-4504-9405-e09873e97ef4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d1cb6f01-512a-4504-9405-e09873e97ef4",
+ "signature": "2694",
+ "parish": "Žumberk",
+ "district": "Chrudim",
+ "places": [
+  "Žumberk",
+  "Zaječice",
+  "Bítovany"
+ ],
+ "place_codes": {
+  "Žumberk": 197831,
+  "Zaječice": 190365,
+  "Bítovany": 4898
+ },
+ "records": {
+  "Z": "1760–1783"
+ },
+ "scans": 87,
+ "language": "latina",
+ "points": [
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1763,
+   "months": "II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1772,
+   "months": "V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 64,
+   "type": "Z",
+   "year": 1775,
+   "months": "IX",
+   "page": "fol. 125",
+   "place": "Zaječice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 73,
+   "type": "Z",
+   "year": 1779,
+   "months": "III",
+   "place": "Zaječice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1780,
+   "months": "X",
+   "place": "Zaječice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1783,
+   "months": "X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 87,
+   "type": "blank",
+   "note": "uzavírací doložka 1792",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

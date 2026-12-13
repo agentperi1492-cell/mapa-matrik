@@ -1,0 +1,103 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7e76a0ae-28d4-44eb-9067-c4c0df7d6ebc",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7e76a0ae-28d4-44eb-9067-c4c0df7d6ebc",
+ "signature": "2518",
+ "parish": "Ledeč nad Sázavou",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Ledeč nad Sázavou",
+  "Číhošť",
+  "Kozlov",
+  "Ostrov",
+  "Sychrov",
+  "Tunochody"
+ ],
+ "place_codes": {
+  "Ledeč nad Sázavou": 409537,
+  "Číhošť": 23663,
+  "Kozlov": 71668,
+  "Ostrov": 46809,
+  "Sychrov": 186007,
+  "Tunochody": 23698
+ },
+ "records": {
+  "N": "1733–1758"
+ },
+ "scans": 1395,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1736,
+   "months": "VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 92,
+   "type": "N",
+   "year": 1740,
+   "months": "VIII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 97,
+   "type": "N",
+   "year": 1740,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1744,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1744,
+   "months": "IV",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1744,
+   "months": "VII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1745,
+   "months": "VII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 188,
+   "type": "N",
+   "year": 1746,
+   "months": "VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 298,
+   "type": "N",
+   "year": 1751,
+   "months": "II",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

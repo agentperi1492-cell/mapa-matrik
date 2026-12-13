@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3889",
+ "url": "https://digi.ceskearchivy.cz/3889",
+ "signature": "Hoštice 13",
+ "parish": "Hoštice",
+ "district": "Tábor",
+ "places": [
+  "Hoštice",
+  "Nemyšl"
+ ],
+ "place_codes": {
+  "Hoštice": 46191,
+  "Nemyšl": 103314
+ },
+ "records": {
+  "iN": "1754–1914",
+  "iO": "1754–1914",
+  "iZ": "1754–1914"
+ },
+ "scans": 192,
+ "points": [
+  {
+   "scan": 1,
+   "type": "title",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 49,
+   "type": "iN",
+   "year": 1754,
+   "year_to": 1771,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "year": 1772,
+   "year_to": 1811,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

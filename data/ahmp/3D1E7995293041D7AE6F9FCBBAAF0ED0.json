@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "3D1E7995293041D7AE6F9FCBBAAF0ED0",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=3D1E7995293041D7AE6F9FCBBAAF0ED0",
+ "signature": "OSPSM N1",
+ "parish": "Praha – Smíchov (civilní matrika)",
+ "district": "území Hlavního města Prahy",
+ "places": [
+  "Smíchov"
+ ],
+ "place_codes": {
+  "Smíchov": 400301
+ },
+ "records": {
+  "N": "1902–1903"
+ },
+ "scans": 206,
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1902,
+   "months": "I–II",
+   "page": "fol. 46",
+   "place": "Smíchov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 51,
+   "type": "N",
+   "year": 1902,
+   "months": "II–V",
+   "page": "fol. 47",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 52,
+   "type": "N",
+   "year": 1902,
+   "months": "V–VII",
+   "page": "fol. 48",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 53,
+   "type": "N",
+   "year": 1903,
+   "months": "I–III",
+   "page": "fol. 49",
+   "place": "Smíchov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1903,
+   "months": "VI–IX",
+   "page": "fol. 50",
+   "place": "Smíchov",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

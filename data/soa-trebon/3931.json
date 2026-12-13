@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3931",
+ "url": "https://digi.ceskearchivy.cz/3931",
+ "signature": "Humpolec 1",
+ "parish": "Humpolec",
+ "district": "Pelhřimov",
+ "places": [
+  "Humpolec"
+ ],
+ "place_codes": {
+  "Humpolec": 404349
+ },
+ "records": {
+  "N": "1674–1781",
+  "O": "1674–1781",
+  "Z": "1674–1781"
+ },
+ "language": "latina, čeština",
+ "points": [
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1687,
+   "months": "XII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1688,
+   "months": "IV",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1690,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1685,
+   "months": "III",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1686,
+   "months": "VII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 100,
+   "type": "O",
+   "year": 1702,
+   "months": "II–V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1702,
+   "months": "X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1690,
+   "months": "II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1696,
+   "months": "IV",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1700,
+   "months": "IV–VII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 156,
+   "type": "Z",
+   "year": 1709,
+   "months": "VI",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

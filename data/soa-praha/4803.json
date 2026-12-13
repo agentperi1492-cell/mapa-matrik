@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4803",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4803",
+ "signature": "Český Brod 15",
+ "parish": "Český Brod",
+ "district": "Kolín",
+ "places": [
+  "Český Brod"
+ ],
+ "place_codes": {
+  "Český Brod": 402141
+ },
+ "records": {
+  "Z": "1780–1815",
+  "iZ": "1780–1815"
+ },
+ "points": [
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1797,
+   "months": "XI–XII",
+   "page": "fol. 84v",
+   "place": "Český Brod",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1798,
+   "months": "I–IV",
+   "page": "fol. 86r",
+   "place": "Český Brod",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 150,
+   "type": "iZ",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 151,
+   "type": "iZ",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 157,
+   "type": "iZ",
+   "letters": "P",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 158,
+   "type": "iZ",
+   "letters": "P",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 159,
+   "type": "iZ",
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "3883",
+ "url": "https://digi.ceskearchivy.cz/3883",
+ "signature": "Hoštice 7",
+ "parish": "Hoštice",
+ "district": "Tábor",
+ "places": [
+  "Nemyšl"
+ ],
+ "place_codes": {
+  "Nemyšl": 103314
+ },
+ "records": {
+  "N": "1785–1854",
+  "O": "1785–1854",
+  "Z": "1785–1854"
+ },
+ "scans": 154,
+ "points": [
+  {
+   "scan": 1,
+   "type": "title",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1797,
+   "year_to": 1802,
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 23,
+   "type": "O",
+   "year": 1853,
+   "year_to": 1854,
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1785,
+   "page": "fol. 1",
+   "place": "Nemyšl",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "IV",
+   "page": "fol. 2",
+   "place": "Nemyšl",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1811,
+   "place": "Nemyšl",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ],
+ "order": "mixed"
+}

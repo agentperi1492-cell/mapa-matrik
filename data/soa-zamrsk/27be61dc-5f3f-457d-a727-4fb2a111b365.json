@@ -21,12 +21,24 @@
    "type": "Z",
    "year": 1832,
    "by": "schranka"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1865,
+   "months": "VII–VIII",
+   "page": "fol. 73",
+   "by": "agentperi1492-cell"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-01"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
   }
  ],
  "scans": 198

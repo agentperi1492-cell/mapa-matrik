@@ -25,12 +25,25 @@
    "type": "O",
    "year": 1834,
    "by": "michal-source"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1877,
+   "months": "I",
+   "page": "22",
+   "place": "Kramolín",
+   "by": "agentperi1492-cell"
   }
  ],
  "sources": [
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
   }
  ]
 }

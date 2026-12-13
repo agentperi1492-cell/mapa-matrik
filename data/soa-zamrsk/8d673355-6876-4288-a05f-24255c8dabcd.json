@@ -1,0 +1,133 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8d673355-6876-4288-a05f-24255c8dabcd",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8d673355-6876-4288-a05f-24255c8dabcd",
+ "signature": "2527",
+ "parish": "Ledeč nad Sázavou",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Ledeč nad Sázavou",
+  "Číhošť",
+  "Ostrov"
+ ],
+ "place_codes": {
+  "Ledeč nad Sázavou": 409537,
+  "Číhošť": 23663,
+  "Ostrov": 46809
+ },
+ "records": {
+  "O": "1635–1745",
+  "Z": "1634–1745"
+ },
+ "scans": 1410,
+ "language": "latina, čeština",
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1669,
+   "months": "X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 99,
+   "type": "O",
+   "year": 1677,
+   "months": "II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 102,
+   "type": "O",
+   "year": 1678,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1694,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 152,
+   "type": "O",
+   "year": 1695,
+   "months": "X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1706,
+   "months": "VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 225,
+   "type": "O",
+   "year": 1727,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 229,
+   "type": "O",
+   "year": 1729,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 232,
+   "type": "O",
+   "year": 1732,
+   "months": "VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 250,
+   "type": "O",
+   "year": 1738,
+   "months": "V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 253,
+   "type": "O",
+   "year": 1739,
+   "months": "V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 285,
+   "type": "O",
+   "year": 1744,
+   "months": "VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 367,
+   "type": "Z",
+   "year": 1708,
+   "months": "II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 372,
+   "type": "Z",
+   "year": 1709,
+   "months": "VI",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

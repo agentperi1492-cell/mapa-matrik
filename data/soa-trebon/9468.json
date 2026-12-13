@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9468",
+ "url": "https://digi.ceskearchivy.cz/9468",
+ "signature": "Želiv 13D",
+ "parish": "Želiv",
+ "district": "Pelhřimov",
+ "places": [
+  "Želiv"
+ ],
+ "place_codes": {
+  "Želiv": 196274
+ },
+ "records": {
+  "O": "1849–1933"
+ },
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1872,
+   "months": "X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1898,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1899,
+   "months": "X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1909,
+   "months": "II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 107,
+   "type": "O",
+   "year": 1913,
+   "months": "X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 109,
+   "type": "O",
+   "year": 1917,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1920,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 132,
+   "type": "O",
+   "year": 1925,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 144,
+   "type": "O",
+   "year": 1931,
+   "months": "IV",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

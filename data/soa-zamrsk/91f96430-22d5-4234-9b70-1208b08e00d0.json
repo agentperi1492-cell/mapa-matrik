@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "91f96430-22d5-4234-9b70-1208b08e00d0",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/91f96430-22d5-4234-9b70-1208b08e00d0",
+ "signature": "7746",
+ "parish": "Přibyslav",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Přibyslav"
+ ],
+ "place_codes": {
+  "Přibyslav": 135691
+ },
+ "records": {
+  "O": "1768–1926"
+ },
+ "scans": 199,
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1811,
+   "months": "IV",
+   "page": "fol. 11v",
+   "place": "Přibyslav",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1837,
+   "year_to": 1838,
+   "months": "XI–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1838,
+   "year_to": 1839,
+   "months": "XI–I",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

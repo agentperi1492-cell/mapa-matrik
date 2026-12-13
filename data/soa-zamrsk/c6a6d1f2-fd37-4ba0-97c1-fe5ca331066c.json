@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c6a6d1f2-fd37-4ba0-97c1-fe5ca331066c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c6a6d1f2-fd37-4ba0-97c1-fe5ca331066c",
+ "signature": "2299",
+ "parish": "Vysoké Mýto",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Vysoké Mýto-Město"
+ ],
+ "place_codes": {
+  "Vysoké Mýto-Město": 411493
+ },
+ "records": {
+  "Z": "1809–1826"
+ },
+ "scans": 232,
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1811,
+   "months": "IV",
+   "page": "41",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

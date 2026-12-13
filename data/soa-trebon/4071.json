@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4071",
+ "url": "https://digi.ceskearchivy.cz/4071",
+ "signature": "Chotoviny 5",
+ "parish": "Chotoviny",
+ "district": "Tábor",
+ "places": [
+  "Chotoviny"
+ ],
+ "place_codes": {
+  "Chotoviny": 53414
+ },
+ "records": {
+  "N": "1758–1805",
+  "O": "1758–1805",
+  "Z": "1758–1805"
+ },
+ "scans": 346,
+ "points": [
+  {
+   "scan": 195,
+   "type": "O",
+   "year": 1780,
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 198,
+   "type": "O",
+   "year": 1781,
+   "months": "VIII–XI",
+   "page": "386–387",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 199,
+   "type": "O",
+   "year": 1782,
+   "months": "II",
+   "page": "388–389",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ],
+ "order": "mixed"
+}

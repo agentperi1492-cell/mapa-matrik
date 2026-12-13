@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6894",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6894",
+ "signature": "Kostelec nad Černými lesy 22",
+ "parish": "Kostelec nad Černými lesy",
+ "district": "Praha-východ",
+ "places": [
+  "Kostelec nad Černými lesy"
+ ],
+ "place_codes": {
+  "Kostelec nad Černými lesy": 70165
+ },
+ "records": {
+  "Z": "1766–1828",
+  "iZ": "1784–1828"
+ },
+ "points": [
+  {
+   "scan": 258,
+   "type": "iZ",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 259,
+   "type": "iZ",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ],
+ "scans": 279
+}

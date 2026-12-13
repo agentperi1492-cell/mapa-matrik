@@ -1,0 +1,158 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "385dffc2-74d9-439e-bf6e-e9c78bb44d4a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/385dffc2-74d9-439e-bf6e-e9c78bb44d4a",
+ "signature": "2517",
+ "parish": "Ledeč nad Sázavou",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Ledeč nad Sázavou",
+  "Číhošť",
+  "Hradec",
+  "Hroznětín",
+  "Kožlí",
+  "Mstislavice",
+  "Ostrov",
+  "Sychrov",
+  "Vrbka"
+ ],
+ "place_codes": {
+  "Ledeč nad Sázavou": 409537,
+  "Číhošť": 23663,
+  "Hradec": 46795,
+  "Hroznětín": 23680,
+  "Kožlí": 72087,
+  "Mstislavice": 6955,
+  "Ostrov": 46809,
+  "Sychrov": 186007,
+  "Vrbka": 186015
+ },
+ "records": {
+  "N": "1677–1732"
+ },
+ "scans": 1383,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1679,
+   "months": "X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1680,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 56,
+   "type": "N",
+   "year": 1681,
+   "months": "IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1681,
+   "months": "IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 74,
+   "type": "N",
+   "year": 1683,
+   "months": "IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1684,
+   "months": "IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1688,
+   "months": "VIII–IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 280,
+   "type": "N",
+   "year": 1705,
+   "months": "X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 284,
+   "type": "N",
+   "year": 1706,
+   "months": "VII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 286,
+   "type": "N",
+   "year": 1706,
+   "months": "X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 310,
+   "type": "N",
+   "year": 1709,
+   "months": "IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 324,
+   "type": "N",
+   "year": 1712,
+   "months": "VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 325,
+   "type": "N",
+   "year": 1712,
+   "months": "VII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 370,
+   "type": "N",
+   "year": 1720,
+   "months": "V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 436,
+   "type": "N",
+   "year": 1730,
+   "months": "V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 456,
+   "type": "N",
+   "year": 1732,
+   "months": "X",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

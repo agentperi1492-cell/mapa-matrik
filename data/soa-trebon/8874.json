@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "8874",
+ "url": "https://digi.ceskearchivy.cz/8874",
+ "signature": "Želiv 7",
+ "parish": "Želiv",
+ "district": "Pelhřimov",
+ "places": [
+  "Želiv"
+ ],
+ "place_codes": {
+  "Želiv": 196274
+ },
+ "records": {
+  "N": "1856–1894"
+ },
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1878,
+   "months": "XII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1892,
+   "months": "III",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

@@ -34,6 +34,15 @@
    "scan": 205,
    "type": "N",
    "year": 1858
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1853,
+   "months": "IX",
+   "page": "189",
+   "place": "Mohelno",
+   "by": "agentperi1492-cell"
   }
  ],
  "order": "mixed",
@@ -41,6 +50,10 @@
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
   }
  ]
 }

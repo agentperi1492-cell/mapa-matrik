@@ -1,0 +1,190 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "F3D49B7E029442329A2C96384CDE01C9",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=F3D49B7E029442329A2C96384CDE01C9",
+ "signature": "VIN i5",
+ "parish": "Praha Královské Vinohrady – sv. Ludmila",
+ "district": "území Hlavního města Prahy",
+ "places": [
+  "Vinohrady"
+ ],
+ "place_codes": {
+  "Vinohrady": 490229
+ },
+ "records": {
+  "iO": "1902–1920"
+ },
+ "scans": 462,
+ "points": [
+  {
+   "scan": 22,
+   "type": "iO",
+   "year": 1909,
+   "months": "VIII–XI",
+   "page": "fol. 15",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 23,
+   "type": "iO",
+   "year": 1910,
+   "months": "I–VIII",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 24,
+   "type": "iO",
+   "year": 1910,
+   "months": "VIII–XI",
+   "page": "fol. 16",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 25,
+   "type": "iO",
+   "year": 1911,
+   "months": "I–VI",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "year": 1911,
+   "months": "VI–XI",
+   "page": "fol. 17",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 27,
+   "type": "iO",
+   "year": 1911,
+   "year_to": 1912,
+   "months": "XI–V",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 28,
+   "type": "iO",
+   "year": 1912,
+   "months": "V–X",
+   "page": "fol. 18",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 29,
+   "type": "iO",
+   "year": 1912,
+   "year_to": 1913,
+   "months": "X–I",
+   "page": "fol. 18",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "year": 1913,
+   "months": "I–VIII",
+   "page": "fol. 19",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 31,
+   "type": "iO",
+   "year": 1913,
+   "year_to": 1914,
+   "months": "VIII–II",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 32,
+   "type": "iO",
+   "year": 1914,
+   "months": "II–VIII",
+   "page": "fol. 20",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 33,
+   "type": "iO",
+   "year": 1914,
+   "year_to": 1915,
+   "months": "VIII–XI",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 34,
+   "type": "iO",
+   "year": 1915,
+   "year_to": 1917,
+   "months": "XI–II",
+   "page": "fol. 21",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 35,
+   "type": "iO",
+   "year": 1917,
+   "year_to": 1918,
+   "months": "II–I",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 36,
+   "type": "iO",
+   "year": 1918,
+   "months": "I–VIII",
+   "page": "fol. 22",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 37,
+   "type": "iO",
+   "year": 1918,
+   "year_to": 1919,
+   "months": "IX–III",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 38,
+   "type": "iO",
+   "year": 1919,
+   "months": "IV–IX",
+   "page": "fol. 23",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 39,
+   "type": "iO",
+   "year": 1919,
+   "year_to": 1920,
+   "months": "IX–II",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

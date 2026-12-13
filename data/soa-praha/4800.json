@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4800",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4800",
+ "signature": "Český Brod 12",
+ "parish": "Český Brod",
+ "district": "Kolín",
+ "places": [
+  "Český Brod"
+ ],
+ "place_codes": {
+  "Český Brod": 402141
+ },
+ "records": {
+  "O": "1780–1815",
+  "iO": "1780–1815"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1796,
+   "page": "fol. 44r",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1796,
+   "months": "VI",
+   "page": "fol. 45r",
+   "place": "Český Brod",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1814,
+   "months": "XII",
+   "page": "fol. 75r",
+   "place": "Český Brod",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 66,
+   "type": "iO",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 69,
+   "type": "iO",
+   "letters": "P",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 70,
+   "type": "iO",
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

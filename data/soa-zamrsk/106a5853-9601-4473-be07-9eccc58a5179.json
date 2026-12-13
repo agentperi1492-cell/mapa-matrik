@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "106a5853-9601-4473-be07-9eccc58a5179",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/106a5853-9601-4473-be07-9eccc58a5179",
+ "signature": "2516",
+ "parish": "Ledeč nad Sázavou",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Ledeč nad Sázavou",
+  "Obrvaň",
+  "Ostrov"
+ ],
+ "place_codes": {
+  "Ledeč nad Sázavou": 409537,
+  "Obrvaň": 36374,
+  "Ostrov": 46809
+ },
+ "records": {
+  "N": "1634–1676"
+ },
+ "scans": 1263,
+ "language": "latina, čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 151,
+   "type": "N",
+   "year": 1647,
+   "months": "XII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 180,
+   "type": "N",
+   "year": 1650,
+   "months": "VII",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "40c93827-71e1-4a7e-b76c-72dde08a719d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/40c93827-71e1-4a7e-b76c-72dde08a719d",
+ "signature": "3055",
+ "parish": "Štoky",
+ "district": "Havlíčkův Brod",
+ "places": [
+  "Štoky",
+  "Antonínův Důl"
+ ],
+ "place_codes": {
+  "Štoky": 164054,
+  "Antonínův Důl": 157902
+ },
+ "records": {
+  "O": "1837–1876"
+ },
+ "scans": 101,
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1838,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1838,
+   "months": "II–VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1838,
+   "months": "X–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1839,
+   "months": "II",
+   "page": "fol. 5",
+   "place": "Štoky",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

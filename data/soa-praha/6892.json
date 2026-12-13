@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "6892",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/6892",
+ "signature": "Kostelec nad Černými lesy 20",
+ "parish": "Kostelec nad Černými lesy",
+ "district": "Praha-východ",
+ "places": [
+  "Kostelec nad Černými lesy"
+ ],
+ "place_codes": {
+  "Kostelec nad Černými lesy": 70165
+ },
+ "records": {
+  "O": "1784–1854",
+  "iO": "1784–1854"
+ },
+ "points": [
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1799,
+   "months": "X",
+   "page": "fol. 32r",
+   "place": "Kostelec nad Černými lesy",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1801,
+   "months": "IV",
+   "page": "fol. 33r",
+   "place": "Kostelec nad Černými lesy",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 163,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1844,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 164,
+   "type": "iO",
+   "year": 1845,
+   "year_to": 1854,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 172,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1852,
+   "letters": "P",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 173,
+   "type": "iO",
+   "year": 1853,
+   "year_to": 1854,
+   "letters": "P",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 174,
+   "type": "iO",
+   "year": 1784,
+   "year_to": 1854,
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

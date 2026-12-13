@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9462",
+ "url": "https://digi.ceskearchivy.cz/9462",
+ "signature": "Želiv 12A",
+ "parish": "Želiv",
+ "district": "Pelhřimov",
+ "places": [
+  "Želiv"
+ ],
+ "place_codes": {
+  "Želiv": 196274
+ },
+ "records": {
+  "N": "1895–1907"
+ },
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1898,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1900,
+   "months": "III",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1900,
+   "months": "IV",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1901,
+   "months": "VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 46,
+   "type": "N",
+   "year": 1904,
+   "months": "IV",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

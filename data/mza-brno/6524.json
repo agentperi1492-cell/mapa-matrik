@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6524",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6524",
+ "signature": "N Mohelno 1885–1904, kniha č. 10638",
+ "parish": "Mohelno",
+ "district": "Třebíč",
+ "places": [
+  "Mohelno"
+ ],
+ "place_codes": {
+  "Mohelno": 98051
+ },
+ "records": {
+  "N": "1885–1904"
+ },
+ "scans": 83,
+ "language": "čeština",
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1896,
+   "months": "XI",
+   "page": "44",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

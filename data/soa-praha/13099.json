@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "13099",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/13099",
+ "signature": "Předměřice nad Jizerou 28",
+ "parish": "Předměřice nad Jizerou",
+ "district": "Mladá Boleslav",
+ "places": [
+  "Kochánky"
+ ],
+ "place_codes": {
+  "Kochánky": 67733
+ },
+ "records": {
+  "Z": "1818–1864"
+ },
+ "points": [
+  {
+   "scan": 6,
+   "type": "Z",
+   "year": 1825,
+   "year_to": 1826,
+   "months": "XII–VI",
+   "page": "11–12",
+   "place": "Kochánky",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1830,
+   "year_to": 1831,
+   "months": "VI–VI",
+   "page": "19–22",
+   "place": "Kochánky",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1831,
+   "year_to": 1832,
+   "months": "VIII–II",
+   "page": "23–26",
+   "place": "Kochánky",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1832,
+   "months": "II–VII",
+   "page": "27–30",
+   "place": "Kochánky",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}

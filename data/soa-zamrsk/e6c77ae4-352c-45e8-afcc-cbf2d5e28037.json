@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "e6c77ae4-352c-45e8-afcc-cbf2d5e28037",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/e6c77ae4-352c-45e8-afcc-cbf2d5e28037",
+ "signature": "2307",
+ "parish": "Vysoké Mýto",
+ "district": "Ústí nad Orlicí",
+ "places": [
+  "Vysoké Mýto-Město",
+  "Svařeň"
+ ],
+ "place_codes": {
+  "Vysoké Mýto-Město": 411493,
+  "Svařeň": 159956
+ },
+ "records": {
+  "iZ": "1737–1831"
+ },
+ "scans": 175,
+ "language": "čeština",
+ "points": [
+  {
+   "scan": 50,
+   "type": "iZ",
+   "year": 1782,
+   "months": "II–V",
+   "letters": "H",
+   "place": "Svařeň",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 53,
+   "type": "iZ",
+   "year": 1807,
+   "year_to": 1809,
+   "months": "VIII–IV",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 54,
+   "type": "iZ",
+   "year": 1811,
+   "months": "IV",
+   "page": "41",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 73,
+   "type": "iZ",
+   "year": 1801,
+   "months": "II",
+   "page": "65",
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-13"
+  }
+ ]
+}
