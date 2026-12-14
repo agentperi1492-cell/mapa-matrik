@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "4e3fa548-a761-4578-b8c4-b7629460f8a2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/4e3fa548-a761-4578-b8c4-b7629460f8a2",
+ "signature": "255",
+ "parish": "Krouna",
+ "records": {
+  "iN": "1797–1850",
+  "iO": "1797–1850",
+  "iZ": "1797–1850"
+ },
+ "scans": 89,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 20,
+   "type": "iN",
+   "letters": "M, N",
+   "note": "řada pro matriku C (1797–1826)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 30,
+   "type": "iO",
+   "letters": "A–C",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 36,
+   "type": "iZ",
+   "letters": "A, B, C",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 38,
+   "type": "iZ",
+   "year": 1797,
+   "year_to": 1827,
+   "letters": "E, F, H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 42,
+   "type": "iZ",
+   "year": 1798,
+   "year_to": 1826,
+   "letters": "P, S",
+   "note": "Lit. R zcela vynechána (přepsána dohledávkou P)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 76,
+   "type": "iZ",
+   "letters": "A, B",
+   "note": "řada pro matriky D a E (1827–1850)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 79,
+   "type": "iZ",
+   "year": 1827,
+   "year_to": 1836,
+   "letters": "E, G, H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 86,
+   "type": "iZ",
+   "year": 1826,
+   "year_to": 1840,
+   "letters": "R, Ř, S",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

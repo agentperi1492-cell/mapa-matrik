@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "97b1ea1a-1899-4819-bf59-01d03dc7f2cd",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/97b1ea1a-1899-4819-bf59-01d03dc7f2cd",
+ "signature": "759",
+ "parish": "Horní Bradlo (Modletín)",
+ "records": {
+  "iN": "1787–1844",
+  "iO": "1787–1844",
+  "iZ": "1787–1844"
+ },
+ "scans": 106,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 81,
+   "type": "iZ",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 82,
+   "type": "iZ",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 98,
+   "type": "iZ",
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 99,
+   "type": "iZ",
+   "letters": "S",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

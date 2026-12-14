@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d186c350-2db2-4c0b-a464-5fdaa4b2facc",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d186c350-2db2-4c0b-a464-5fdaa4b2facc",
+ "signature": "231",
+ "parish": "Hlinsko",
+ "records": {
+  "Z": "1785–1803",
+  "iZ": "1785–1803"
+ },
+ "scans": 214,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 204,
+   "type": "iZ",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 205,
+   "type": "iZ",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 209,
+   "type": "iZ",
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

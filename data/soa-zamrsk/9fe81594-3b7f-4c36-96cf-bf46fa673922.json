@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9fe81594-3b7f-4c36-96cf-bf46fa673922",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9fe81594-3b7f-4c36-96cf-bf46fa673922",
+ "signature": "376C",
+ "parish": "Trhová Kamenice",
+ "records": {
+  "iZ": "1712–1801"
+ },
+ "scans": 69,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 61,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1801,
+   "note": "4. rejstříkový oddíl (1784–1801)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 64,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1801,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 67,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1800,
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

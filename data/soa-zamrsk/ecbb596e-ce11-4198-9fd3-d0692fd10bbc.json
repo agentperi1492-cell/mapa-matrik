@@ -1,0 +1,95 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ecbb596e-ce11-4198-9fd3-d0692fd10bbc",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ecbb596e-ce11-4198-9fd3-d0692fd10bbc",
+ "signature": "1020",
+ "parish": "Práčov",
+ "records": {
+  "Z": "1801–1834",
+  "iZ": "1801–1834"
+ },
+ "scans": 75,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1826,
+   "page": "52–53",
+   "place": "Práčov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "page": "58–59",
+   "place": "Svídnice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1805,
+   "year_to": 1816,
+   "page": "102–109",
+   "place": "Trpišov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1803,
+   "year_to": 1829,
+   "page": "148–167",
+   "place": "Výsonín",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 61,
+   "type": "iZ",
+   "letters": "J",
+   "note": "řazeno před H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 62,
+   "type": "iZ",
+   "year": 1801,
+   "year_to": 1828,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 69,
+   "type": "iZ",
+   "year": 1803,
+   "year_to": 1817,
+   "letters": "R",
+   "note": "zápisy R v rejstříku končí rokem 1817",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 70,
+   "type": "iZ",
+   "letters": "S",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 71,
+   "type": "iZ",
+   "year": 1805,
+   "year_to": 1810,
+   "letters": "T",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

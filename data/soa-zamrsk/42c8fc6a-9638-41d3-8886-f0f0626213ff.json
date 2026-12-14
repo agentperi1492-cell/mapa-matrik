@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "42c8fc6a-9638-41d3-8886-f0f0626213ff",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/42c8fc6a-9638-41d3-8886-f0f0626213ff",
+ "signature": "945",
+ "parish": "Chrast",
+ "records": {
+  "iZ": "1709–1840"
+ },
+ "scans": 99,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 31,
+   "type": "iZ",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 33,
+   "type": "iZ",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 72,
+   "type": "iZ",
+   "year": 1785,
+   "year_to": 1840,
+   "letters": "R, Ř",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 73,
+   "type": "iZ",
+   "year": 1785,
+   "year_to": 1840,
+   "letters": "R, Ř",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

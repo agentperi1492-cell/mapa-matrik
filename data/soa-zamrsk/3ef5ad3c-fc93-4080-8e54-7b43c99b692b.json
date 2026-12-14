@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3ef5ad3c-fc93-4080-8e54-7b43c99b692b",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3ef5ad3c-fc93-4080-8e54-7b43c99b692b",
+ "signature": "254",
+ "parish": "Krouna",
+ "records": {
+  "iN": "1784–1797",
+  "iO": "1784–1797",
+  "iZ": "1784–1797"
+ },
+ "scans": 47,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 6,
+   "type": "iZ",
+   "place": "Krouna",
+   "letters": "C",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 9,
+   "type": "iZ",
+   "place": "Krouna",
+   "letters": "G",
+   "note": "fol. 17–18; chybí fol. 19–20 (H)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 10,
+   "type": "iZ",
+   "place": "Krouna",
+   "letters": "J",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 18,
+   "type": "iZ",
+   "place": "Krouna",
+   "letters": "R, S",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 27,
+   "type": "iZ",
+   "place": "Oldřiš",
+   "letters": "H",
+   "note": "sloupec Zemřelo prázdný",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 31,
+   "type": "iZ",
+   "place": "Humperky",
+   "letters": "H",
+   "note": "sloupec Zemřelo prázdný",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 32,
+   "type": "iZ",
+   "place": "Otradov",
+   "letters": "A",
+   "note": "H a R nejsou vyvedena",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 40,
+   "type": "iZ",
+   "place": "Česká Rybná",
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 43,
+   "type": "iZ",
+   "place": "Česká Rybná",
+   "letters": "R, S",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 46,
+   "type": "iO",
+   "place": "Česká Rybná",
+   "letters": "L–R",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

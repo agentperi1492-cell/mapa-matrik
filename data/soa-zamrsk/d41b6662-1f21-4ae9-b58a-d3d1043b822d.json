@@ -1,0 +1,107 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d41b6662-1f21-4ae9-b58a-d3d1043b822d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d41b6662-1f21-4ae9-b58a-d3d1043b822d",
+ "signature": "246",
+ "parish": "Krouna",
+ "records": {
+  "N": "1784–1798",
+  "O": "1784–1798",
+  "Z": "1784–1798"
+ },
+ "scans": 141,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 50,
+   "type": "N",
+   "year": 1792,
+   "year_to": 1797,
+   "place": "Krouna",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1788,
+   "year_to": 1797,
+   "place": "Česká Rybná",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1787,
+   "place": "Krouna",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1792,
+   "year_to": 1793,
+   "place": "Krouna",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 116,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1798,
+   "page": "fol. 56–57",
+   "place": "Krouna",
+   "note": "10. 2. 1794 – 1. 10. 1798",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 120,
+   "type": "Z",
+   "year": 1798,
+   "months": "X",
+   "place": "Krouna",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 125,
+   "type": "Z",
+   "year": 1784,
+   "page": "fol. 62",
+   "place": "Otradov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1798,
+   "page": "fol. 113",
+   "place": "Otradov",
+   "note": "3. 5. 1797 – 26. 9. 1798",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 130,
+   "type": "Z",
+   "year": 1798,
+   "months": "IX",
+   "place": "Otradov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1790,
+   "year_to": 1791,
+   "place": "Česká Rybná",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

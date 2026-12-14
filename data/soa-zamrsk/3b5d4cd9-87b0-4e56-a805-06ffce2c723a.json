@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "3b5d4cd9-87b0-4e56-a805-06ffce2c723a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/3b5d4cd9-87b0-4e56-a805-06ffce2c723a",
+ "signature": "1019",
+ "parish": "Práčov",
+ "records": {
+  "Z": "1784–1800",
+  "iZ": "1784–1800"
+ },
+ "scans": 38,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 23,
+   "type": "iZ",
+   "year": 1792,
+   "year_to": 1798,
+   "letters": "H",
+   "note": "1. vnitřní úmrtní rejstřík",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 27,
+   "type": "iZ",
+   "year": 1790,
+   "year_to": 1799,
+   "letters": "R",
+   "note": "1. vnitřní úmrtní rejstřík",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 33,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1802,
+   "letters": "H",
+   "note": "2. vnitřní úmrtní rejstřík",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 35,
+   "type": "iZ",
+   "year": 1787,
+   "year_to": 1799,
+   "letters": "R",
+   "note": "2. vnitřní úmrtní rejstřík",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

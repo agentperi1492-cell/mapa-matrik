@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c968b174-d61c-4075-bd9d-42b50af028bb",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c968b174-d61c-4075-bd9d-42b50af028bb",
+ "signature": "375",
+ "parish": "Trhová Kamenice",
+ "records": {
+  "Z": "1802–1837",
+  "iZ": "1802–1837"
+ },
+ "scans": 168,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1817,
+   "year_to": 1820,
+   "page": "86–87",
+   "place": "Rohozná",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 147,
+   "type": "iZ",
+   "year": 1802,
+   "year_to": 1837,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 148,
+   "type": "iZ",
+   "year": 1802,
+   "year_to": 1837,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 160,
+   "type": "iZ",
+   "year": 1802,
+   "year_to": 1837,
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 161,
+   "type": "blank",
+   "letters": "R",
+   "note": "konec oddílu R bez dalších zápisů",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

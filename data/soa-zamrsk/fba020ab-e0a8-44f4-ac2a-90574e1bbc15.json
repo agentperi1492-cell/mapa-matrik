@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fba020ab-e0a8-44f4-ac2a-90574e1bbc15",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fba020ab-e0a8-44f4-ac2a-90574e1bbc15",
+ "signature": "387B",
+ "parish": "Včelákov",
+ "records": {
+  "iZ": "1784–1876"
+ },
+ "scans": 67,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 21,
+   "type": "iZ",
+   "year": 1785,
+   "year_to": 1839,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 22,
+   "type": "iZ",
+   "year": 1785,
+   "year_to": 1839,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 45,
+   "type": "iZ",
+   "letters": "P",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 46,
+   "type": "iZ",
+   "year": 1784,
+   "year_to": 1840,
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 47,
+   "type": "iZ",
+   "year": 1842,
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

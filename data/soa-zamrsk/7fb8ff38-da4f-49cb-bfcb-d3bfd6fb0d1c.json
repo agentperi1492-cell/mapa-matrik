@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "7fb8ff38-da4f-49cb-bfcb-d3bfd6fb0d1c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/7fb8ff38-da4f-49cb-bfcb-d3bfd6fb0d1c",
+ "signature": "243",
+ "parish": "Kameničky",
+ "records": {
+  "iN": "1801–1868",
+  "iZ": "1801–1868"
+ },
+ "scans": 147,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 99,
+   "type": "iZ",
+   "year": 1801,
+   "year_to": 1829,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 100,
+   "type": "iZ",
+   "year": 1801,
+   "year_to": 1829,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 114,
+   "type": "iZ",
+   "letters": "P",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 115,
+   "type": "iZ",
+   "letters": "P",
+   "note": "P psáno přes škrtnuté R",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 117,
+   "type": "iZ",
+   "year": 1804,
+   "year_to": 1835,
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 118,
+   "type": "iZ",
+   "year": 1838,
+   "year_to": 1868,
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

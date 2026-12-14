@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0e6b3339-c857-4c92-937a-b9aef81447ec",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0e6b3339-c857-4c92-937a-b9aef81447ec",
+ "signature": "242",
+ "parish": "Kameničky",
+ "records": {
+  "iN": "1788–1801",
+  "iO": "1788–1801",
+  "iZ": "1788–1801"
+ },
+ "scans": 66,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 34,
+   "type": "iZ",
+   "year": 1788,
+   "year_to": 1800,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 41,
+   "type": "iZ",
+   "year": 1789,
+   "year_to": 1799,
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}

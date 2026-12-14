@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "c8bde49b-0591-4a58-856a-f7c733c8cf6d",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/c8bde49b-0591-4a58-856a-f7c733c8cf6d",
+ "signature": "232",
+ "parish": "Hlinsko",
+ "records": {
+  "Z": "1804–1839",
+  "iZ": "1804–1839"
+ },
+ "scans": 303,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 260,
+   "type": "iZ",
+   "letters": "A",
+   "note": "začátek vnitřního rejstříku zemřelých",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 275,
+   "type": "iZ",
+   "year": 1804,
+   "year_to": 1839,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 276,
+   "type": "iZ",
+   "year": 1804,
+   "year_to": 1839,
+   "letters": "H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 277,
+   "type": "iZ",
+   "letters": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 291,
+   "type": "iZ",
+   "year": 1804,
+   "year_to": 1839,
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 292,
+   "type": "iZ",
+   "year": 1804,
+   "year_to": 1839,
+   "letters": "R",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-14"
+  }
+ ]
+}
