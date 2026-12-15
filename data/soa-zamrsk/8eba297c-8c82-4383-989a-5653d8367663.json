@@ -1,0 +1,243 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "8eba297c-8c82-4383-989a-5653d8367663",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/8eba297c-8c82-4383-989a-5653d8367663",
+ "signature": "252",
+ "parish": "Krouna",
+ "records": {
+  "Z": "1797–1833"
+ },
+ "scans": 134,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 4,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1798,
+   "page": "1",
+   "place": "Krouna",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1802,
+   "page": "8",
+   "place": "Krouna",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1808,
+   "year_to": 1809,
+   "page": "18",
+   "place": "Krouna",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1814,
+   "page": "28",
+   "place": "Krouna",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 41,
+   "type": "Z",
+   "year": 1821,
+   "year_to": 1822,
+   "page": "38",
+   "place": "Krouna",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1825,
+   "year_to": 1826,
+   "page": "45",
+   "place": "Krouna",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 49,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1827,
+   "page": "47",
+   "place": "Krouna",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 51,
+   "type": "Z",
+   "year": 1827,
+   "page": "49",
+   "place": "Krouna",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 62,
+   "type": "blank",
+   "page": "60",
+   "place": "Krouna",
+   "note": "konec oddílu Krouna bez zápisů",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 63,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1802,
+   "page": "61",
+   "place": "Oldřiš",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1813,
+   "page": "64",
+   "place": "Oldřiš",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 69,
+   "type": "Z",
+   "year": 1823,
+   "year_to": 1828,
+   "page": "67",
+   "place": "Oldřiš",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1803,
+   "page": "77",
+   "place": "Humperky",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1829,
+   "page": "81",
+   "place": "Humperky",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 78,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1799,
+   "page": "85",
+   "place": "Otradov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1808,
+   "year_to": 1810,
+   "page": "91",
+   "place": "Otradov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1825,
+   "year_to": 1826,
+   "page": "99",
+   "place": "Otradov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1827,
+   "page": "101",
+   "place": "Otradov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1797,
+   "year_to": 1798,
+   "page": "110",
+   "place": "Česká Rybná",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1812,
+   "page": "124",
+   "place": "Česká Rybná",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1823,
+   "page": "134",
+   "place": "Česká Rybná",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 124,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1827,
+   "page": "137",
+   "place": "Česká Rybná",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1816,
+   "page": "150",
+   "note": "od stavu vojenského",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1815,
+   "page": "152",
+   "place": "Krouna",
+   "note": "poznaménání Židů",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1810,
+   "page": "153",
+   "note": "děti nekatolíků",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}

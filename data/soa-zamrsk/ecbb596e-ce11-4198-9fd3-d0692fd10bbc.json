@@ -14,19 +14,112 @@
  "order": "by_village",
  "points": [
   {
+   "scan": 6,
+   "type": "Z",
+   "page": "6–7",
+   "place": "Práčov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1815,
+   "year_to": 1824,
+   "page": "8–9",
+   "place": "Práčov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1830,
+   "page": "10–11",
+   "place": "Práčov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1820,
+   "page": "14–15",
+   "place": "Brusy",
+   "note": "vlevo pag. 14 prázdná (Práčov), vpravo Brusy",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1824,
+   "year_to": 1834,
+   "page": "16–17",
+   "place": "Brusy",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1804,
+   "year_to": 1818,
+   "page": "18–19",
+   "place": "Kochánovice",
+   "note": "vlevo pag. 18 prázdná (Brusy), vpravo Kochánovice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 13,
+   "type": "Z",
+   "year": 1819,
+   "year_to": 1834,
+   "page": "20–21",
+   "place": "Kochánovice",
+   "note": "vpravo pag. 21 prázdná",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1802,
+   "page": "24–25",
+   "place": "Svídnice",
+   "note": "vlevo pag. 24 prázdná (Kochánovice), vpravo začátek Svídnice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1818,
+   "year_to": 1820,
+   "page": "44–45",
+   "place": "Svídnice",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 28,
    "type": "Z",
    "year": 1824,
    "year_to": 1826,
    "page": "52–53",
-   "place": "Práčov",
+   "place": "Svídnice",
    "by": "agentperi1492-cell"
   },
   {
    "scan": 31,
    "type": "Z",
+   "year": 1829,
+   "year_to": 1830,
    "page": "58–59",
    "place": "Svídnice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "page": "98–99",
+   "place": "Trpišov",
+   "note": "vlevo pag. 98 prázdná, vpravo začátek Trpišova",
    "by": "agentperi1492-cell"
   },
   {
@@ -39,12 +132,58 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 40,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1818,
+   "page": "108–109",
+   "place": "Trpišov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1832,
+   "year_to": 1834,
+   "page": "116–117",
+   "place": "Trpišov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1801,
+   "year_to": 1802,
+   "page": "146–147",
+   "place": "Výsonín",
+   "note": "vlevo pag. 146 prázdná, vpravo začátek Výsonína",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 46,
    "type": "Z",
    "year": 1803,
    "year_to": 1829,
    "page": "148–167",
    "place": "Výsonín",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1818,
+   "page": "156–157",
+   "place": "Výsonín",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1834,
+   "page": "168–169",
+   "place": "Výsonín",
+   "note": "konec Výsonína, pag. 169 prázdná",
    "by": "agentperi1492-cell"
   },
   {
@@ -90,6 +229,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-14"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
   }
  ]
 }

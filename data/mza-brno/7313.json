@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7313",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7313",
+ "signature": "Vojnův Městec, kn. 16509, NOZ + I-N 1754–1779",
+ "parish": "Vojnův Městec",
+ "records": {
+  "N": "1754–1779",
+  "O": "1754–1779",
+  "Z": "1754–1779",
+  "iN": "1754–1779"
+ },
+ "scans": 223,
+ "order": "mixed",
+ "points": [
+  {
+   "scan": 1,
+   "type": "title",
+   "note": "rozdělení knihy: N 2–75 a 142–176, O 76–106, Z 107–141 a 196–217, iN 177–195",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 182,
+   "type": "iN",
+   "letters": "L",
+   "page": "6",
+   "note": "vlevo prázdný list po K; H leží na sn. 179–181",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}

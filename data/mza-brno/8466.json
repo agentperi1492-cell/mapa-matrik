@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "8466",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/8466",
+ "signature": "Telč, kn. 7003, I-N 1730–1784",
+ "parish": "Telč",
+ "records": {
+  "iN": "1730–1784"
+ },
+ "scans": 169,
+ "points": [
+  {
+   "scan": 36,
+   "type": "iN",
+   "letters": "H",
+   "year": 1733,
+   "year_to": 1739,
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 37,
+   "type": "iN",
+   "letters": "H",
+   "year": 1739,
+   "year_to": 1746,
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 38,
+   "type": "iN",
+   "letters": "H",
+   "year": 1746,
+   "year_to": 1753,
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 39,
+   "type": "iN",
+   "letters": "H",
+   "year": 1753,
+   "year_to": 1760,
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 40,
+   "type": "iN",
+   "letters": "H",
+   "year": 1760,
+   "year_to": 1765,
+   "page": "6",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 41,
+   "type": "iN",
+   "letters": "H",
+   "year": 1765,
+   "year_to": 1769,
+   "page": "9",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 42,
+   "type": "iN",
+   "letters": "H",
+   "year": 1769,
+   "year_to": 1775,
+   "page": "10",
+   "note": "nový oddíl 1769–1784",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 44,
+   "type": "iN",
+   "letters": "H",
+   "year": 1779,
+   "year_to": 1784,
+   "note": "konec písmene H",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 50,
+   "type": "iN",
+   "letters": "I, J",
+   "year": 1737,
+   "year_to": 1759,
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}
