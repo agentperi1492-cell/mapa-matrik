@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "12260",
+ "url": "https://digi.ceskearchivy.cz/12260",
+ "signature": "Pelhřimov 3A (OÚ)",
+ "parish": "OÚ Pelhřimov",
+ "records": {
+  "O": "1929–1945"
+ },
+ "scans": 244,
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1929,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1930,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1931,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1932,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1933,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1934,
+   "note": "přelomový list Rok 1934",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 110,
+   "type": "O",
+   "year": 1937,
+   "months": "XI–XII",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6083",
+ "url": "https://digi.ceskearchivy.cz/6083",
+ "signature": "Nový Rychnov 23",
+ "parish": "Nový Rychnov",
+ "records": {
+  "iN": "1878–1914"
+ },
+ "points": [
+  {
+   "scan": 13,
+   "type": "iN",
+   "letters": "H",
+   "year": 1879,
+   "year_to": 1888,
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 14,
+   "type": "iN",
+   "letters": "H",
+   "year": 1889,
+   "year_to": 1908,
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}

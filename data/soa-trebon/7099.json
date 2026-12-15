@@ -21,12 +21,37 @@
    "type": "O",
    "year": 1928,
    "by": "schranka"
+  },
+  {
+   "scan": 190,
+   "type": "O",
+   "year": 1919,
+   "months": "II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 212,
+   "type": "O",
+   "year": 1920,
+   "months": "VIII–IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 281,
+   "type": "O",
+   "year": 1928,
+   "months": "X–XI",
+   "by": "agentperi1492-cell"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-11-13"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
   }
  ],
  "places": [

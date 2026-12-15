@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "9007",
+ "url": "https://digi.ceskearchivy.cz/9007",
+ "signature": "Pelhřimov 3 (OÚ)",
+ "parish": "OÚ Pelhřimov",
+ "records": {
+  "O": "1922–1928"
+ },
+ "scans": 86,
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1922,
+   "months": "I–III",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1925,
+   "months": "VII–VIII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1926,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1927,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1928,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1928,
+   "months": "XI–XII",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}

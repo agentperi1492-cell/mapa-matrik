@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6348",
+ "url": "https://digi.ceskearchivy.cz/6348",
+ "signature": "Pelhřimov 40",
+ "parish": "Pelhřimov",
+ "records": {
+  "Z": "1916–1928"
+ },
+ "points": [
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1921,
+   "months": "VI–VII",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}

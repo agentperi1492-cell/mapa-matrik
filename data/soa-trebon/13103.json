@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "13103",
+ "url": "https://digi.ceskearchivy.cz/13103",
+ "signature": "Humpolec 1 (CČSH)",
+ "parish": "Humpolec (CČSH)",
+ "records": {
+  "O": "1921–1941"
+ },
+ "scans": 90,
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1921,
+   "months": "V–VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1921,
+   "months": "VI–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1926,
+   "year_to": 1927,
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1941,
+   "months": "XII",
+   "note": "částečně anonymizováno",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}

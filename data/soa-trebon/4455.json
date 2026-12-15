@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "4455",
+ "url": "https://digi.ceskearchivy.cz/4455",
+ "signature": "Jiřice 15",
+ "parish": "Jiřice",
+ "records": {
+  "N": "1874–1887"
+ },
+ "scans": 101,
+ "points": [
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1883,
+   "months": "III–VI",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}

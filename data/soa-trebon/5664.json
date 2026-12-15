@@ -1,0 +1,255 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "5664",
+ "url": "https://digi.ceskearchivy.cz/5664",
+ "signature": "Mladé Bříště 8",
+ "parish": "Mladé Bříště",
+ "records": {
+  "O": "1851–1923"
+ },
+ "scans": 351,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 2,
+   "type": "title",
+   "note": "titulní seznam obcí s koncovými roky",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1889,
+   "place": "Komorovice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1897,
+   "year_to": 1899,
+   "place": "Komorovice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1907,
+   "year_to": 1908,
+   "place": "Komorovice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1918,
+   "months": "VI–XI",
+   "place": "Komorovice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1922,
+   "months": "XI",
+   "place": "Komorovice",
+   "note": "závěr oddílu Komorovice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1856,
+   "year_to": 1857,
+   "place": "Mladé Bříště",
+   "note": "začátek oddílu",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1861,
+   "year_to": 1862,
+   "place": "Mladé Bříště",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1878,
+   "year_to": 1879,
+   "place": "Mladé Bříště",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "year": 1901,
+   "year_to": 1902,
+   "place": "Vlčí hory",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1919,
+   "months": "VI–XI",
+   "place": "Vlčí hory",
+   "note": "konec oddílu",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 114,
+   "type": "O",
+   "year": 1851,
+   "months": "II–III",
+   "place": "Vystrkov",
+   "note": "začátek oddílu",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 125,
+   "type": "O",
+   "year": 1876,
+   "year_to": 1878,
+   "place": "Vystrkov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1898,
+   "year_to": 1900,
+   "place": "Vystrkov",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1912,
+   "year_to": 1913,
+   "place": "Vystrkov",
+   "note": "konec oddílu",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1861,
+   "year_to": 1862,
+   "place": "Záhoří",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1885,
+   "year_to": 1886,
+   "place": "Záhoří",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1866,
+   "months": "I–II",
+   "place": "Kletečná",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 310,
+   "type": "O",
+   "year": 1889,
+   "year_to": 1890,
+   "place": "Hojkovy",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 312,
+   "type": "O",
+   "year": 1890,
+   "months": "X–XI",
+   "place": "Hojkovy",
+   "note": "konec oddílu",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 313,
+   "type": "O",
+   "year": 1851,
+   "year_to": 1856,
+   "place": "Onšovice",
+   "note": "začátek oddílu",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 325,
+   "type": "O",
+   "year": 1894,
+   "year_to": 1899,
+   "place": "Onšovice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 331,
+   "type": "O",
+   "year": 1920,
+   "months": "V–XI",
+   "place": "Onšovice",
+   "note": "konec oddílu",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 332,
+   "type": "O",
+   "year": 1853,
+   "year_to": 1856,
+   "place": "Milotice",
+   "note": "začátek oddílu",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 345,
+   "type": "O",
+   "year": 1902,
+   "year_to": 1903,
+   "place": "Milotice",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 347,
+   "type": "O",
+   "year": 1923,
+   "months": "XI",
+   "place": "Milotice",
+   "note": "konec oddílu",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 348,
+   "type": "O",
+   "year": 1887,
+   "months": "IX–XI",
+   "place": "Mysletín",
+   "note": "dodatek vzadu",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 350,
+   "type": "O",
+   "year": 1890,
+   "year_to": 1891,
+   "place": "Mysletín",
+   "note": "dodatek vzadu",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}

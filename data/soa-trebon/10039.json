@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10039",
+ "url": "https://digi.ceskearchivy.cz/10039",
+ "signature": "Humpolec 14B",
+ "parish": "Humpolec",
+ "records": {
+  "O": "1930–1942"
+ },
+ "scans": 95,
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1930,
+   "year_to": 1931,
+   "place": "Čejov",
+   "note": "začátek oddílu (Čejov)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1934,
+   "months": "I–IV",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1935,
+   "year_to": 1936,
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}

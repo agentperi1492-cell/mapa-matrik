@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "11121",
+ "url": "https://digi.ceskearchivy.cz/11121",
+ "signature": "Pelhřimov 39A",
+ "parish": "Pelhřimov",
+ "records": {
+  "O": "1929–1946"
+ },
+ "scans": 432,
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1929,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1930,
+   "months": "II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1931,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1933,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1934,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1937,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}

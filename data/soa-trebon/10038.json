@@ -1,0 +1,148 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "10038",
+ "url": "https://digi.ceskearchivy.cz/10038",
+ "signature": "Humpolec 14A",
+ "parish": "Humpolec",
+ "records": {
+  "O": "1898–1938"
+ },
+ "scans": 303,
+ "points": [
+  {
+   "scan": 160,
+   "type": "O",
+   "year": 1915,
+   "months": "IV–V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1918,
+   "year_to": 1919,
+   "note": "přechod 1918 XII / 1919 I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1920,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1921,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 207,
+   "type": "O",
+   "year": 1922,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 213,
+   "type": "O",
+   "year": 1923,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 219,
+   "type": "O",
+   "year": 1924,
+   "months": "I–IV",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 224,
+   "type": "O",
+   "year": 1925,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1926,
+   "months": "II–IV",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 234,
+   "type": "O",
+   "year": 1927,
+   "months": "I–III",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 238,
+   "type": "O",
+   "year": 1928,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 243,
+   "type": "O",
+   "year": 1929,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 249,
+   "type": "O",
+   "year": 1930,
+   "months": "II–III",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 256,
+   "type": "O",
+   "year": 1931,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 261,
+   "type": "O",
+   "year": 1932,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 267,
+   "type": "O",
+   "year": 1933,
+   "months": "I",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 273,
+   "type": "O",
+   "year": 1934,
+   "months": "II–IV",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 302,
+   "type": "O",
+   "year": 1938,
+   "months": "XII",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}

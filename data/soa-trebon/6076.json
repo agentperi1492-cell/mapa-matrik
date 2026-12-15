@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "archive": "soa-trebon",
+ "portal": "digi-ceskearchivy",
+ "portal_id": "6076",
+ "url": "https://digi.ceskearchivy.cz/6076",
+ "signature": "Nový Rychnov 16",
+ "parish": "Nový Rychnov",
+ "records": {
+  "N": "1878–1888"
+ },
+ "scans": 258,
+ "points": [
+  {
+   "scan": 210,
+   "type": "N",
+   "year": 1886,
+   "months": "VI",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-15"
+  }
+ ]
+}
