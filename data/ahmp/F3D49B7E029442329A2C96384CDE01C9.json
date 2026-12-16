@@ -19,6 +19,50 @@
  "scans": 462,
  "points": [
   {
+   "scan": 17,
+   "type": "iO",
+   "year": 1907,
+   "months": "IV–X",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 18,
+   "type": "iO",
+   "year": 1907,
+   "year_to": 1908,
+   "months": "X–V",
+   "page": "fol. 13",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 19,
+   "type": "iO",
+   "year": 1908,
+   "months": "IV–XI",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 20,
+   "type": "iO",
+   "year": 1908,
+   "year_to": 1909,
+   "months": "XI–II",
+   "page": "fol. 14",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 21,
+   "type": "iO",
+   "year": 1909,
+   "months": "II–VIII",
+   "letters": "B",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 22,
    "type": "iO",
    "year": 1909,
@@ -185,6 +229,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-13"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-16"
   }
  ]
 }

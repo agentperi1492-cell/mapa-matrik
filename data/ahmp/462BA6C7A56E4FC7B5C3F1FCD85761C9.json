@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "462BA6C7A56E4FC7B5C3F1FCD85761C9",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=462BA6C7A56E4FC7B5C3F1FCD85761C9",
+ "signature": "OSPSM O3",
+ "parish": "Praha – Smíchov (civilní matrika)",
+ "district": "území Hlavního města Prahy",
+ "places": [
+  "Smíchov"
+ ],
+ "place_codes": {
+  "Smíchov": 400301
+ },
+ "records": {
+  "O": "1921–1923"
+ },
+ "scans": 486,
+ "index": false,
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1921,
+   "months": "X",
+   "note": "první zápisy knihy bez abecedního rejstříku",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 174,
+   "type": "O",
+   "year": 1922,
+   "months": "VII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 482,
+   "type": "O",
+   "year": 1923,
+   "months": "VIII",
+   "note": "konec knihy bez rejstříku",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-16"
+  }
+ ]
+}

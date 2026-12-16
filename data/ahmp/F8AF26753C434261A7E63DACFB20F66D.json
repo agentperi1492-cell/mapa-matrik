@@ -18,6 +18,32 @@
  "district": "území Hlavního města Prahy",
  "points": [
   {
+   "scan": 68,
+   "type": "iO",
+   "year": 1890,
+   "year_to": 1901,
+   "letters": "S",
+   "note": "konec písmene S",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 70,
+   "type": "iO",
+   "year": 1825,
+   "year_to": 1890,
+   "letters": "T",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 71,
+   "type": "iO",
+   "year": 1663,
+   "year_to": 1901,
+   "page": "127",
+   "letters": "U",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 78,
    "type": "iO",
    "letters": "Y",
@@ -48,6 +74,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-16"
   }
  ]
 }

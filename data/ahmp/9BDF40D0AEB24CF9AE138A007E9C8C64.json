@@ -1,0 +1,322 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "9BDF40D0AEB24CF9AE138A007E9C8C64",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=9BDF40D0AEB24CF9AE138A007E9C8C64",
+ "signature": "ČSSM O1",
+ "parish": "Praha – Smíchov (Církev československá)",
+ "district": "území Hlavního města Prahy",
+ "places": [
+  "Smíchov"
+ ],
+ "place_codes": {
+  "Smíchov": 400301
+ },
+ "records": {
+  "O": "1921–1929"
+ },
+ "scans": 338,
+ "index": false,
+ "points": [
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1921,
+   "months": "IV",
+   "page": "8–9",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1921,
+   "months": "X",
+   "page": "44–45",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1921,
+   "months": "X",
+   "page": "46–47",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1921,
+   "months": "X",
+   "page": "48–49",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1921,
+   "months": "XI",
+   "page": "50–51",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1921,
+   "months": "XI",
+   "page": "52–53",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1921,
+   "months": "XI",
+   "page": "54–55",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 34,
+   "type": "O",
+   "year": 1921,
+   "months": "XI–XII",
+   "page": "56–57",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1921,
+   "months": "XII",
+   "page": "58–59",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1921,
+   "year_to": 1922,
+   "months": "XII–I",
+   "page": "60–61",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1922,
+   "months": "I",
+   "page": "62–63",
+   "note": "přilepená příluka přes spodní zápis",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 38,
+   "type": "O",
+   "year": 1922,
+   "months": "I",
+   "page": "62–63",
+   "note": "stejná dvoustrana se zvednutou přílukou",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1922,
+   "months": "II",
+   "page": "64–65",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1922,
+   "months": "II",
+   "page": "66–67",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1922,
+   "months": "II",
+   "page": "66–67",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1922,
+   "months": "II",
+   "page": "68–69",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1922,
+   "months": "II–III",
+   "page": "70–71",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 44,
+   "type": "O",
+   "year": 1922,
+   "months": "III",
+   "page": "72–73",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1922,
+   "months": "III",
+   "page": "74–75",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1922,
+   "months": "III–IV",
+   "page": "76–77",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1922,
+   "months": "IV",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1922,
+   "months": "IV–V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1922,
+   "months": "V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1922,
+   "months": "V–VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1922,
+   "months": "VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1922,
+   "months": "VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1922,
+   "months": "VI–VII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1922,
+   "months": "VII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1922,
+   "months": "VII–VIII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1922,
+   "months": "VIII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1922,
+   "months": "VIII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1922,
+   "months": "VIII–IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1922,
+   "months": "IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1922,
+   "months": "IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1922,
+   "months": "IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1922,
+   "months": "X",
+   "page": "108–109",
+   "note": "za sn. 62 jsou na sn. 63–69 vloženy volné oddací listy",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1922,
+   "months": "XI",
+   "page": "114–115",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 336,
+   "type": "O",
+   "year": 1929,
+   "months": "X",
+   "note": "poslední zápis knihy bez rejstříku, vedle prázdná předsádka",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-16"
+  }
+ ]
+}

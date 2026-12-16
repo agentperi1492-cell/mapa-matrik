@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "840B06CE691A4F66B7DD00CBE620F221",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=840B06CE691A4F66B7DD00CBE620F221",
+ "signature": "OSPSM O2",
+ "parish": "Praha – Smíchov (civilní matrika)",
+ "district": "území Hlavního města Prahy",
+ "places": [
+  "Smíchov"
+ ],
+ "place_codes": {
+  "Smíchov": 400301
+ },
+ "records": {
+  "O": "1920–1921"
+ },
+ "scans": 502,
+ "index": false,
+ "points": [
+  {
+   "scan": 498,
+   "type": "O",
+   "year": 1921,
+   "months": "X",
+   "note": "konec knihy bez abecedního rejstříku",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-16"
+  }
+ ]
+}

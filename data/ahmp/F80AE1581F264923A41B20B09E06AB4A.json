@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "F80AE1581F264923A41B20B09E06AB4A",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=F80AE1581F264923A41B20B09E06AB4A",
+ "signature": "STR O5",
+ "parish": "Strahov – kostel Nanebevzetí P. Marie",
+ "district": "území Hlavního města Prahy",
+ "places": [
+  "Hradčany"
+ ],
+ "place_codes": {
+  "Hradčany": 490075
+ },
+ "records": {
+  "O": "1843–1864"
+ },
+ "scans": 203,
+ "points": [
+  {
+   "scan": 192,
+   "type": "O",
+   "year": 1864,
+   "months": "II",
+   "page": "fol. 187 / 191",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-16"
+  }
+ ]
+}

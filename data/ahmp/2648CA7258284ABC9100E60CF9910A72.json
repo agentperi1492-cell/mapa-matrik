@@ -1,0 +1,96 @@
+{
+ "schema": 1,
+ "archive": "ahmp",
+ "portal": "pragapublica",
+ "portal_id": "2648CA7258284ABC9100E60CF9910A72",
+ "url": "https://katalog.ahmp.cz/pragapublica/permalink?xid=2648CA7258284ABC9100E60CF9910A72",
+ "signature": "SM N30",
+ "parish": "Praha Smíchov – sv. Václav",
+ "district": "území Hlavního města Prahy",
+ "places": [
+  "Smíchov"
+ ],
+ "place_codes": {
+  "Smíchov": 400301
+ },
+ "records": {
+  "N": "1898–1901"
+ },
+ "scans": 1033,
+ "index": false,
+ "points": [
+  {
+   "scan": 515,
+   "type": "N",
+   "year": 1899,
+   "months": "X–XI",
+   "page": "fol. 250",
+   "note": "pololistová matrika (liché sn. levá strana, sudé pravá)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 559,
+   "type": "N",
+   "year": 1899,
+   "months": "XII",
+   "page": "fol. 272",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 620,
+   "type": "N",
+   "page": "fol. 301",
+   "note": "pravá strana",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 700,
+   "type": "N",
+   "page": "fol. 341",
+   "note": "pravá strana",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 779,
+   "type": "N",
+   "year": 1900,
+   "months": "VI",
+   "page": "fol. 380",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 859,
+   "type": "N",
+   "year": 1900,
+   "months": "VIII–IX",
+   "page": "fol. 418",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 940,
+   "type": "N",
+   "page": "fol. 458",
+   "note": "pravá strana",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 1028,
+   "type": "N",
+   "year": 1901,
+   "page": "fol. 501",
+   "note": "poslední popsané folio bez rejstříku",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 1030,
+   "type": "blank",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-16"
+  }
+ ]
+}
