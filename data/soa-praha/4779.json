@@ -1,0 +1,527 @@
+{
+ "schema": 1,
+ "archive": "soa-praha",
+ "portal": "ebadatelna",
+ "portal_id": "4779",
+ "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4779",
+ "signature": "Červené Janovice 33",
+ "parish": "Červené Janovice",
+ "records": {
+  "N": "1717–1727",
+  "O": "1698–1728",
+  "Z": "1698–1703"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1717,
+   "months": "X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1722,
+   "months": "XI–XII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1723,
+   "months": "III–V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1723,
+   "months": "V–VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1723,
+   "months": "VI–VIII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1723,
+   "months": "VIII–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1723,
+   "months": "X–XII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1724,
+   "months": "I–III",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1724,
+   "months": "III–V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1724,
+   "months": "V–VIII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1724,
+   "months": "VIII–XII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 33,
+   "type": "N",
+   "year": 1725,
+   "months": "I–IV",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1725,
+   "months": "IV–V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1725,
+   "months": "V–VIII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1725,
+   "months": "VIII–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1726,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1726,
+   "months": "II–IV",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1726,
+   "months": "V–VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1726,
+   "months": "VI–IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 45,
+   "type": "N",
+   "year": 1727,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 45,
+   "type": "O",
+   "year": 1698,
+   "months": "V–VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1698,
+   "months": "IX–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 47,
+   "type": "O",
+   "year": 1699,
+   "months": "I–II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1699,
+   "months": "II",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1699,
+   "months": "II–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1700,
+   "months": "I–VII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1700,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1701,
+   "months": "II–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 53,
+   "type": "O",
+   "year": 1702,
+   "months": "II–IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1703,
+   "months": "I–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1704,
+   "months": "VIII–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1705,
+   "months": "VII–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1706,
+   "months": "I–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1707,
+   "months": "II–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1708,
+   "months": "I–VII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1708,
+   "months": "VII–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1709,
+   "months": "I–V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 62,
+   "type": "O",
+   "year": 1709,
+   "months": "V–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 63,
+   "type": "O",
+   "year": 1709,
+   "months": "X–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 64,
+   "type": "O",
+   "year": 1710,
+   "months": "I–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 65,
+   "type": "O",
+   "year": 1710,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1711,
+   "months": "II–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1711,
+   "months": "X–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1711,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 69,
+   "type": "O",
+   "year": 1712,
+   "months": "VI–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 70,
+   "type": "O",
+   "year": 1713,
+   "months": "II–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 71,
+   "type": "O",
+   "year": 1714,
+   "months": "II–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 72,
+   "type": "O",
+   "year": 1714,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1715,
+   "months": "II–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1716,
+   "months": "I–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 75,
+   "type": "O",
+   "year": 1716,
+   "months": "X–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1717,
+   "months": "II–V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1717,
+   "months": "V–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1718,
+   "months": "I–V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1718,
+   "months": "VII–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1718,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1719,
+   "months": "II–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1720,
+   "months": "I–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1721,
+   "months": "IX–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1722,
+   "months": "V–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1722,
+   "months": "X–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 86,
+   "type": "O",
+   "year": 1723,
+   "months": "V–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1724,
+   "months": "I–VI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1724,
+   "months": "VII–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 89,
+   "type": "O",
+   "year": 1725,
+   "months": "II–IX",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1725,
+   "months": "X–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1726,
+   "months": "II–XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 92,
+   "type": "O",
+   "year": 1727,
+   "months": "I–X",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1728,
+   "months": "XI",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1698,
+   "months": "I–V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1698,
+   "months": "VII–VIII",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1702,
+   "months": "V–XII",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "scans": 102,
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-17"
+  }
+ ]
+}
