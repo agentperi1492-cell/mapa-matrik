@@ -33,6 +33,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-17"
   }
  ],
  "points": [
@@ -250,6 +254,16 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 26,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "X–I",
+   "place": "Chříč",
+   "note": "oddíl Chříč (3 zápisy), následuje škrtnuto A. 1786.",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 27,
    "type": "O",
    "place": "Lhota",
@@ -266,6 +280,25 @@
    "year_to": 1801,
    "note": "roky 1799 a 1800 bez zápisu",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1784,
+   "year_to": 1785,
+   "months": "V–I",
+   "place": "Slatina",
+   "note": "oddíl Slatina (2 zápisy), následuje škrtnuto A. 1786.",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1793,
+   "year_to": 1799,
+   "place": "Šípy",
+   "note": "fara Čistá, 2 zápisy (II/1793 a V/1799)",
+   "by": "agentperi1492-cell"
   }
  ],
  "aliases": {

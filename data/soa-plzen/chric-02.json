@@ -92,6 +92,17 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 39,
+   "type": "O",
+   "year": 1786,
+   "year_to": 1788,
+   "months": "VI–I",
+   "page": "37",
+   "place": "Chříč",
+   "note": "začátek oddílu Chříč",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 42,
    "type": "O",
    "place": "Chříč",
@@ -177,17 +188,17 @@
   {
    "scan": 65,
    "type": "O",
-   "place": "Chříč",
-   "year": 1837,
-   "year_to": 1838,
-   "by": "kosarlukascz"
+   "year": 1838,
+   "months": "II",
+   "by": "matriky-index"
   },
   {
    "scan": 65,
    "type": "O",
-   "year": 1838,
-   "months": "II",
-   "by": "matriky-index"
+   "place": "Chříč",
+   "year": 1837,
+   "year_to": 1838,
+   "by": "kosarlukascz"
   },
   {
    "scan": 66,
@@ -235,13 +246,15 @@
    "by": "kosarlukascz"
   },
   {
-   "scan": 111,
+   "scan": 102,
    "type": "O",
+   "year": 1786,
+   "year_to": 1790,
+   "months": "X–II",
+   "page": "103",
    "place": "Slatina",
-   "year": 1823,
-   "year_to": 1825,
-   "page": "112",
-   "by": "kosarlukascz"
+   "note": "začátek oddílu Slatina",
+   "by": "agentperi1492-cell"
   },
   {
    "scan": 111,
@@ -249,6 +262,15 @@
    "year": 1825,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 111,
+   "type": "O",
+   "place": "Slatina",
+   "year": 1823,
+   "year_to": 1825,
+   "page": "112",
+   "by": "kosarlukascz"
   },
   {
    "scan": 113,
@@ -289,6 +311,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-17"
   }
  ]
 }

@@ -29,6 +29,35 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 75,
+   "type": "O",
+   "year": 1829,
+   "year_to": 1831,
+   "months": "IX–II",
+   "page": "fol. 19",
+   "place": "Přibyslav",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1835,
+   "year_to": 1836,
+   "months": "III–IV",
+   "page": "fol. 22",
+   "place": "Přibyslav",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1837,
+   "months": "I–V",
+   "page": "fol. 24",
+   "place": "Přibyslav",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 81,
    "type": "O",
    "year": 1837,
@@ -43,6 +72,37 @@
    "year_to": 1839,
    "months": "XI–I",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1839,
+   "year_to": 1840,
+   "months": "II, IX",
+   "page": "fol. 27",
+   "place": "Přibyslav",
+   "note": "mezi 5. 2. 1839 a 14. 9. 1840 předěl Act.",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 113,
+   "type": "O",
+   "year": 1863,
+   "year_to": 1864,
+   "months": "VI–XI",
+   "page": "fol. 57",
+   "place": "Přibyslav",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 198,
+   "type": "O",
+   "year": 1926,
+   "months": "II–VIII",
+   "page": "fol. 171",
+   "place": "Přibyslav",
+   "note": "konec knihy, bez rejstříku",
+   "by": "agentperi1492-cell"
   }
  ],
  "sources": [
@@ -53,6 +113,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-15"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-17"
   }
  ]
 }

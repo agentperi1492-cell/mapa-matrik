@@ -11,6 +11,27 @@
  },
  "points": [
   {
+   "scan": 1,
+   "type": "blank",
+   "note": "úvodní předsádkový list bez zápisů (celkem 204 sn.)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1767,
+   "months": "II–V",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1768,
+   "months": "I–V",
+   "page": "130",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 188,
    "type": "N",
    "year": 1782
@@ -20,6 +41,10 @@
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-17"
   }
  ]
 }

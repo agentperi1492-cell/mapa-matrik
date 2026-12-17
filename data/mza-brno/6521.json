@@ -11,6 +11,28 @@
  },
  "points": [
   {
+   "scan": 28,
+   "type": "N",
+   "year": 1799,
+   "year_to": 1800,
+   "months": "IX–II",
+   "page": "52–53",
+   "place": "Mohelno",
+   "note": "oddíl Mohelno (sn. 2–55)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1801,
+   "year_to": 1802,
+   "months": "IV–I",
+   "page": "56–57",
+   "place": "Mohelno",
+   "note": "oddíl Mohelno (sn. 2–55)",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 84,
    "type": "N",
    "year": 1806
@@ -20,6 +42,10 @@
   {
    "by": "michal-source",
    "date": "2026-12-02"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-17"
   }
  ]
 }

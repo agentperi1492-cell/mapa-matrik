@@ -327,6 +327,15 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 111,
+   "type": "O",
+   "year": 1766,
+   "months": "XI",
+   "page": "20–21",
+   "note": "str. 21: listopad 1766 a vizitace 1766",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 114,
    "type": "O",
    "year": 1768,
@@ -435,6 +444,15 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 135,
+   "type": "O",
+   "year": 1780,
+   "year_to": 1781,
+   "months": "XI–IV",
+   "page": "68–69",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 136,
    "type": "O",
    "year": 1781,
@@ -442,6 +460,16 @@
    "months": "XI–I",
    "page": "70–71",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 141,
+   "type": "O",
+   "year": 1783,
+   "year_to": 1784,
+   "months": "X–I",
+   "page": "81–82",
+   "note": "str. 82: leden 1784 + poznámka o zavedení josefínské knihy od 1. 5. 1784",
+   "by": "agentperi1492-cell"
   },
   {
    "scan": 145,
@@ -458,10 +486,28 @@
    "by": "ondrnovy"
   },
   {
+   "scan": 146,
+   "type": "iO",
+   "year": 1758,
+   "year_to": 1784,
+   "letters": "K–P",
+   "note": "dopisováno i pro strany 82–83 (až do r. 1784)",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 147,
    "type": "iO",
    "letters": "R–W",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 147,
+   "type": "iO",
+   "year": 1758,
+   "year_to": 1784,
+   "letters": "R–W",
+   "note": "vlevo R–S, vpravo T, U, W (vč. odkazů z let 1779–1781)",
+   "by": "agentperi1492-cell"
   },
   {
    "scan": 148,
@@ -767,6 +813,10 @@
   },
   {
    "by": "ondrnovy",
+   "date": "2026-12-17"
+  },
+  {
+   "by": "agentperi1492-cell",
    "date": "2026-12-17"
   }
  ]

@@ -11,6 +11,16 @@
  },
  "points": [
   {
+   "scan": 7,
+   "type": "O",
+   "year": 1793,
+   "months": "I–XI",
+   "page": "10–11",
+   "place": "Mohelno",
+   "note": "oddíl Mohelno (sn. 2–40)",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 13,
    "type": "O",
    "year": 1806
@@ -20,6 +30,10 @@
   {
    "by": "michal-source",
    "date": "2026-12-02"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-17"
   }
  ]
 }
