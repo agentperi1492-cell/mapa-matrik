@@ -29,6 +29,57 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 73,
+   "type": "O",
+   "year": 1824,
+   "year_to": 1826,
+   "months": "V–X",
+   "page": "fol. 17 / str. 57",
+   "place": "Přibyslav",
+   "note": "mezi 7. 2. a 26. 7. 1825 zápis o generální vizitaci 30. 5. 1825",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1826,
+   "year_to": 1829,
+   "months": "X–II",
+   "page": "fol. 18 / str. 58",
+   "place": "Přibyslav",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 76,
+   "type": "O",
+   "year": 1831,
+   "year_to": 1833,
+   "months": "IV–IX",
+   "page": "fol. 20 / str. 60",
+   "place": "Přibyslav",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1833,
+   "year_to": 1835,
+   "months": "IX–II",
+   "page": "fol. 21 / str. 61",
+   "place": "Přibyslav",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 79,
+   "type": "O",
+   "year": 1836,
+   "months": "V–X",
+   "page": "fol. 23 / str. 63",
+   "place": "Přibyslav",
+   "note": "mezi 31. 5. a 26. 7. 1836 zápis o generální vizitaci",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 81,
    "type": "O",
    "year": 1837,
@@ -43,6 +94,15 @@
    "year_to": 1839,
    "months": "XI–I",
    "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1841,
+   "months": "II–V",
+   "page": "fol. 28 / str. 68",
+   "place": "Přibyslav",
+   "by": "agentperi1492-cell"
   }
  ],
  "sources": [
@@ -53,6 +113,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-15"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-18"
   }
  ]
 }
