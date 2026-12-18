@@ -11,6 +11,80 @@
  },
  "points": [
   {
+   "scan": 120,
+   "type": "N",
+   "year": 1766,
+   "months": "I–IV",
+   "page": "120",
+   "note": "18. 1.–6. 4. 1766 (celá farnost Mohelno)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 121,
+   "type": "N",
+   "year": 1766,
+   "months": "IV–VI",
+   "page": "121",
+   "note": "18. 4.–10. 6. 1766 (celá farnost Mohelno)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1766,
+   "months": "VI–IX",
+   "page": "122",
+   "note": "16. 6.–7. 9. 1766 (celá farnost Mohelno)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1768,
+   "year_to": 1769,
+   "months": "XII–III",
+   "page": "133",
+   "note": "31. 12. 1768–1. 3. 1769 (celá farnost Mohelno)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1769,
+   "months": "III–V",
+   "page": "134",
+   "note": "3. 3.–19. 5. 1769 (celá farnost Mohelno)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 135,
+   "type": "N",
+   "year": 1769,
+   "months": "V–VIII",
+   "page": "135",
+   "note": "8. 5.–28. 8. 1769 (celá farnost Mohelno)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1769,
+   "months": "VIII–XII",
+   "page": "136",
+   "note": "16. 8.–8. 12. 1769 (celá farnost Mohelno)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1769,
+   "year_to": 1770,
+   "months": "XII–III",
+   "page": "137",
+   "note": "25. 12. 1769–8. 3. 1770 (celá farnost Mohelno)",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 188,
    "type": "N",
    "year": 1782
@@ -20,6 +94,10 @@
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-18"
   }
  ]
 }
