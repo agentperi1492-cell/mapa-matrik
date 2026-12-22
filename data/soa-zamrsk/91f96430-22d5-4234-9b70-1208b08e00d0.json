@@ -41,6 +41,39 @@
    "by": "rudakvapil"
   },
   {
+   "scan": 59,
+   "type": "O",
+   "year": 1788,
+   "year_to": 1790,
+   "months": "XI–X",
+   "page": "fol. 2v–3r",
+   "place": "Přibyslav",
+   "note": "nahoře vpravo fol. 3 (tužkou 43)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1790,
+   "year_to": 1794,
+   "months": "X–II",
+   "page": "fol. 3v–4r",
+   "place": "Přibyslav",
+   "note": "nahoře vpravo fol. 4 (tužkou 44)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 61,
+   "type": "O",
+   "year": 1794,
+   "year_to": 1797,
+   "months": "VII–II",
+   "page": "fol. 4v–5r",
+   "place": "Přibyslav",
+   "note": "nahoře vpravo fol. 5 (tužkou 45)",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 69,
    "type": "O",
    "year": 1811,
@@ -142,6 +175,10 @@
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-22"
   }
  ]
 }

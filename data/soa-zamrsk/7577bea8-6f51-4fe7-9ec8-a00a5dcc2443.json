@@ -24,12 +24,26 @@
    "year": 1779,
    "months": "VIII",
    "by": "rudakvapil"
+  },
+  {
+   "scan": 154,
+   "type": "N",
+   "year": 1802,
+   "months": "II–X",
+   "page": "fol. 29",
+   "place": "Přibyslav",
+   "note": "vpravo nahoře fol. 29 (v indexu 6042 odkazováno pod fol. 23)",
+   "by": "agentperi1492-cell"
   }
  ],
  "sources": [
   {
    "by": "rudakvapil",
    "date": "2026-12-20"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-22"
   }
  ]
 }

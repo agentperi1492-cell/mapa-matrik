@@ -11,6 +11,32 @@
  },
  "points": [
   {
+   "scan": 48,
+   "type": "O",
+   "year": 1764,
+   "year_to": 1765,
+   "months": "X–IX",
+   "page": "94–95",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 50,
+   "type": "O",
+   "year": 1766,
+   "months": "I–VIII",
+   "page": "98–99",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 52,
+   "type": "O",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "XII–II",
+   "page": "102–103",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 69,
    "type": "O",
    "year": 1777
@@ -26,6 +52,10 @@
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-22"
   }
  ]
 }

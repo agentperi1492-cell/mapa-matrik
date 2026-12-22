@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "d2c506d7-3ebe-40ae-99bd-272b329a0598",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/d2c506d7-3ebe-40ae-99bd-272b329a0598",
+ "signature": "2596",
+ "parish": "Přibyslav",
+ "records": {
+  "iN": "1796–1811",
+  "iO": "1796–1811",
+  "iZ": "1796–1811"
+ },
+ "scans": 53,
+ "points": [
+  {
+   "scan": 35,
+   "type": "iO",
+   "letters": "O",
+   "year": 1796,
+   "year_to": 1811,
+   "page": "33",
+   "note": "společný index N/O/Z",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 40,
+   "type": "iO",
+   "letters": "Q",
+   "year": 1796,
+   "year_to": 1811,
+   "page": "38",
+   "note": "společný index N/O/Z",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 41,
+   "type": "iO",
+   "letters": "R",
+   "year": 1796,
+   "year_to": 1801,
+   "page": "39",
+   "note": "společný index N/O/Z, část 1 (1796 – VI/1801)",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 42,
+   "type": "iO",
+   "letters": "R",
+   "year": 1801,
+   "year_to": 1811,
+   "page": "40",
+   "note": "společný index N/O/Z, část 2 (VII/1801 – 1811)",
+   "by": "agentperi1492-cell"
+  }
+ ],
+ "sources": [
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-22"
+  }
+ ]
+}

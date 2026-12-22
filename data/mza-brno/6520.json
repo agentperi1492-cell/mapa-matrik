@@ -32,6 +32,39 @@
    "by": "agentperi1492-cell"
   },
   {
+   "scan": 131,
+   "type": "N",
+   "year": 1768,
+   "months": "V–IX",
+   "page": "131",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1768,
+   "months": "IX–XII",
+   "page": "132",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1770,
+   "months": "II–VI",
+   "page": "138",
+   "by": "agentperi1492-cell"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1770,
+   "months": "VI–VII",
+   "page": "139",
+   "note": "částečně přečtená horní polovina levé strany",
+   "by": "agentperi1492-cell"
+  },
+  {
    "scan": 188,
    "type": "N",
    "year": 1782
@@ -45,6 +78,10 @@
   {
    "by": "agentperi1492-cell",
    "date": "2026-12-17"
+  },
+  {
+   "by": "agentperi1492-cell",
+   "date": "2026-12-22"
   }
  ]
 }
